@@ -10,7 +10,7 @@ ncontrará algo semelhante a "dentro do HTML". Neste caso, dentro do HTML do tí
 // paragrafo.innerHTML = 'digite um número de 1 à 10';
 
 let listaDeNumerosSorteados = [];
-let numeroLimite = 10;
+let numeroLimite = 100;
 let numeroSecreto = gerarNumeroAleatorio(); 
 let tentativas = 1; 
 
